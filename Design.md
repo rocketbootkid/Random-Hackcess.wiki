@@ -10,7 +10,6 @@
 * Available directions will be stored using a binary naming scheme. Each tile will have a 4 digit code, with each digit determining if a cardinal direction is available. The cardinal direction order in the number will be North-East-South-West. e.g. 1111 indicates all cardinal directions are available, 1010 indicates that only North and South are available. The grid tile images will be so named.
 * The main page will consist of the map grid at the top, and the controls at the bottom. The map will show the tiles in a 5 tile radius around the player.
 * It will be possible to view the entire map in a separate page.
-* Graphical map will be designed by Henry in Tiled.
 
 ## Database
 * Table to store player details (name, role, XP, Gold, current location)
