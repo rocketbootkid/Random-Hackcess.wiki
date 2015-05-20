@@ -1,4 +1,4 @@
-# Random Hackcess | Design
+## Design
 
 * Each "journey" takes place within a 50X50 grid, with origin at the bottom left (South West).
 * Player starts at 25,1 (square at the South edge, in the middle)
