@@ -1,4 +1,4 @@
-## Design
+## Grid Design
 
 * Each "journey" takes place within a 50X50 grid, with origin at the bottom left (South West).
 * Player starts at 25,1 (square at the South edge, in the middle)
@@ -11,7 +11,7 @@
 * The main page will consist of the map grid at the top, and the controls at the bottom. The map will show the tiles in a 5 tile radius around the player.
 * It will be possible to view the entire map in a separate page.
 
-## Database
+## Database Constructs
 * Table to store player details (name, role, XP, Gold, current location)
 * Table to store details of journey (journey id, player id) [A player may embark on multiple journeys]
 * Table to store details of each grid location (grid id, grid coordinates, available directions, link to journey id) [a journey will have multiple grid locations]
